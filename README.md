@@ -1,12 +1,13 @@
 # Welcome to the Quotable app home page!
 
 ## Google Play Downloads
-### [Click Here to download Quotable](https://play.google.com/store/apps/details?id=com.kangaroostudio.quotable.paid)
-### [Click Here to download Quotable Lite](https://play.google.com/store/apps/details?id=com.kangaroostudio.quotable.free)
+### [Click Here to download Quotable](https://play.google.com/store/apps/details?id=com.kangatech.quotable)
 
 ## Privay Policies
 ### [Quotable Privacy Policy](/privacy/)
-### [Quotable Lite Privacy Policy](/privacy-free/)
+
+## Terms & Conditions
+### [Quotable Terms](/terms/)
 
 ## Contact the Developer
 - Suggestions
